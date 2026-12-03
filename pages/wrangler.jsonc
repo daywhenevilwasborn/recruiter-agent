@@ -1,0 +1,8 @@
+{
+  // The public address (Cloudflare Pages). All requests go to the agent Worker via a service binding.
+  "name": "madetobetouched-agent",
+  "pages_build_output_dir": "./public",
+  "compatibility_date": "2026-12-01",
+  "vars": { "PROD_HOST": "madetobetouched-agent.pages.dev" },
+  "services": [{ "binding": "AGENT", "service": "recruiter-agent" }]
+}

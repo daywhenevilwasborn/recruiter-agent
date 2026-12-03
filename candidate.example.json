@@ -1,0 +1,9 @@
+{
+  "name": "Jan Przykładowy",
+  "nameGenitive": "Jana Przykładowego",
+  "role": "Forward Deployed Engineer (AI)",
+  "links": [
+    "https://portfolio.example.dev"
+  ],
+  "profile": "# Kandydat\n- Imię i nazwisko: Jan Przykładowy.\n- Stanowisko, o które się ubiega: Forward Deployed Engineer (AI).\n- Miasto: (miasto).\n- Kontakt: przez kanał rekrutacji. Agent nie podaje telefonu, e-maila ani adresu.\n\n# Umiejętności\n- (technologie i narzędzia, dokładnie jak w CV)\n- Języki: (poziomy jak w CV).\n\n# Projekty\n## (Projekt, rok) — (jedno zdanie, czym jest)\n- (stack, co robi, wynik; link tylko jeśli jest w CV)\n- Portfolio: https://portfolio.example.dev\n\n# Wykształcenie\n- (szkoła lub studia, jak w CV)\n\n# Jak pracuje\n- (jak kandydat pracuje, w jego słowach)\n\n# Ograniczenia\n- (ograniczenia zatwierdzone przez kandydata, np. brak doświadczenia komercyjnego)\n\n# Czego agent nie wie (odpowiedź: nie wiem — warto zapytać kandydata na rozmowie)\n- Oczekiwania finansowe, data rozpoczęcia pracy, forma współpracy, dostępność.\n- Wszystko, czego nie ma powyżej."
+}
